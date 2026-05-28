@@ -15,7 +15,18 @@
 ### 进阶用户：
 - 需要路由器部署：[OpenClash](https://openetkit.com/openclash/install)（OpenWRT 插件,实现全屋加速）
 
-**👉[高速流量免费试用，流媒体/AI全解锁，最低￥0.19/G。](https://t.polarisnet.cloud/#/register?code=G53csTkQ)**
+## 💎 推荐机场
+
+| 机场名称 | 特点与亮点 | 注册入口 |
+|-----------|-------------|-----------|
+| **扬帆云** | [🚀  高速稳定 · 多端支持 · 专业团队维护 · 优质隧道专线 · 全平台客户端支持](https://ml.yfqz1.net/register?code=rV0kbz1o) | **[🔥 推荐注册](https://ml.yfqz1.net/register?code=rV0kbz1o)** |
+| **优信云** | [🚀  高速稳定 · 多端支持 · 专业团队维护 · 优质隧道专线 · 全平台客户端支持](https://www.youxin66.net/#/register?code=5dIe3dVr) | **[🔥 推荐注册](https://www.youxin66.net/#/register?code=5dIe3dVr)** |
+| **疾风云** | [🚀  高速稳定 · 多端支持 · 专业团队维护 · 优质隧道专线 · 全平台客户端支持](https://j134.net/?code=yDjD) | **[🔥 推荐注册](https://j134.net/?code=yDjD)** |
+| **尔湾云** | [🚀  高速稳定 · 多端支持 · 专业团队维护 · 优质隧道专线 · 全平台客户端支持](https://ewanwtt.net/auth/register?code=8FbGPP) | **[🔥 推荐注册](https://ewanwtt.net/auth/register?code=8FbGPP)** |
+
+> ⚠️ **温馨提示**：以上机场长期稳定运营，均支持 **Clash / V2Ray / Shadowrocket** 等客户端。  
+> 🧭 **建议：** 注册后复制订阅链接导入客户端，即可一键使用。
+
 
 ---
 ## 📊 版本状态总览(停更版本仅备份仓库下载)
